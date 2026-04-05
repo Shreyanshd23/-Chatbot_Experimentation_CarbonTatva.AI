@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+faiss-cpu
+pydantic
+pyyaml
+python-dotenv
+tiktoken
+sentence-transformers
